@@ -7,3 +7,5 @@ There is no error checking - I did not write this with a view to it being anythi
 There are 4 files, which I'll try to detail here:
 
 [Controller](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Controller)
+
+[Network](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Network)
