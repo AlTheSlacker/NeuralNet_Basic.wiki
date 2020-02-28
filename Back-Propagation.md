@@ -36,3 +36,6 @@ At last.... the good bit. For each synapse work out the average delta value (Avg
 New weight = Old Weight - AvgDelta * LearningRate
 
 So yes, you can see you can make faster progress with larger LearningRates, unfortunately, you can also miss the solution value you are looking for, so don't get too aggressive with LR.
+
+### Do it again!
+So that will give you 1 epoch of training... keep on looping. A better approach would be to calculate an error rate and loop until it is achieved or no meaningful change occurs. I might get to that if there is enough interest.
