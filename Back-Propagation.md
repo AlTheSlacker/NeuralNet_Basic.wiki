@@ -1,0 +1,2 @@
+## Introduction
+This seems to be a major problem area for some, so I'll try to shed some light on it here. I'm going to do my very best to avoid the theory, the application of the chain rule and any non-basic maths. I do this because it is already well documented all over the net and most coders just want a simple solution.
