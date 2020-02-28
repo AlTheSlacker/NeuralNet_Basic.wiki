@@ -10,6 +10,6 @@ There are 4 files, which I'll try to detail here:
 
 [Network](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Network)
 
-[Synapse](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Synapse)
-
 [Neuron](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Neuron)
+
+[Synapse](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Synapse)
