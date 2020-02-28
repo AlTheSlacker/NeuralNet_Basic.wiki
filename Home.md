@@ -10,4 +10,4 @@ There are 4 files, which I'll try to detail here:
 
 [Network](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Network)
 
-[Neuron] (https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Neuron)
+[Neuron](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Neuron)
