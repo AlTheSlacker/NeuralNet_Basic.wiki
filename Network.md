@@ -5,4 +5,4 @@ Network allows the getting and setting of weights (a synapse property). In futur
 
 In addition to various helper / maintenance methods, Network also contains the feed-forward and back-propagation methods.
 
-For those looking for some guidance on how I dealt with back-propagation, try this page [Back-Propagation](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Back-Propagation)
+For those looking for some guidance on how I dealt with back-propagation, try this page [Back Propagation](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Back-Propagation)
