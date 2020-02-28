@@ -2,7 +2,7 @@
 This seems to be a major problem area for some, so I'll try to shed some light on it here. I'm going to do my very best to avoid the theory, the application of the chain rule and any non-basic maths. I do this because it is already well documented all over the net and most coders just want a simple solution.
 
 ## Concept
-Calculate a correction (lets call it delta) for the outputs and then push that delta backwards through the network. when we have worked out all of the deltas, we can update the weights and try again. One important thing to consider is that we do this for each of our samples from training data and use the average value. Only once we have completely parsed a full set of training data and calculated some average deltas do we update the 
+Calculate a correction (lets call it delta) for the outputs and then push that delta backwards through the network. When we have worked out all of the deltas, we can update the weights and try again. One important thing to consider is that we do this for each of our samples from training data and use the average value. Only once we have completely parsed a full set of training data and calculated some average deltas do we update the weights.
 
 
 ### Start with the outputs
