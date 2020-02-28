@@ -9,3 +9,5 @@ There are 4 files, which I'll try to detail here:
 [Controller](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Controller)
 
 [Network](https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Network)
+
+[Neuron] (https://github.com/AlTheSlacker/NeuralNet_Basic/wiki/Neuron)
