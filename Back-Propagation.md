@@ -25,7 +25,7 @@ For each neuron, we check all of its outputs, for each output we calculate a del
 
 DerivAF(neuron input) * synapse weight * BackpropDelta of the neuron the synapse was connected to.
 
-Sum all of that neuron's deltas together to get that neuron's BackpropDelta.... and repeat. DerivAF is the derivative of the neuron's activation function, lets avoid the maths and suggest they are all out there on the net, nicely worked out for you.
+Sum all of that neuron's deltas together to get that neuron's BackpropDelta.... and repeat for each neuron in the hidden layers. DerivAF is the derivative of the neuron's activation function, lets avoid the maths and suggest they are all out there on the net, nicely worked out for you.
 
 ### Calculate the synapse deltas
 For each one of our samples, for each of our synapses we take the BackpropDelta of the output neuron and multiply it by input neuron output (the value feeding into the synapse). Add this to a list of synapse delta values for each synapse.
