@@ -6,7 +6,9 @@ Calculate a correction (lets call it delta) for the outputs and then push that d
 
 ### Start with the outputs
 First, look at all of the outputs: For each output, work out the amount we got it wrong by
+
 derivError = -(targetdata[dataset][outNeuronID] - neuron.Output);
+
 derivError = -(desired value - actual value);
 
 Assuming you used AFType.Base for the output neurons like I suggested, derivAF = 1
