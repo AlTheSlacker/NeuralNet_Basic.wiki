@@ -1,2 +1,23 @@
 ## Introduction
 This seems to be a major problem area for some, so I'll try to shed some light on it here. I'm going to do my very best to avoid the theory, the application of the chain rule and any non-basic maths. I do this because it is already well documented all over the net and most coders just want a simple solution.
+
+## Concept
+Calculate a correction (lets call it delta) for the outputs and then push that delta backwards through the network. when we have worked out all of the deltas, we can update the weights and try again. One important thing to consider is that we do this for each of our samples from training data and use the average value. Only once we have completely parsed a full set of training data and calculated some average deltas do we update the 
+
+
+### Start with the outputs
+First, look at all of the outputs: For each output, work out the amount we got it wrong by
+derivError = -(targetdata[dataset][outNeuronID] - neuron.Output);
+derivError = -(desired value - actual value);
+
+Assuming you used AFType.Base for the output neurons like I suggested, derivAF = 1
+So we can see that each output neuron gets a BackpropDelta of -(desired value - actual value)
+
+### The hidden layers
+Loop from the neurons by the outputs to the input side of the network.
+
+For each neuron, we check all of its outputs, for each output we calculate a delta value which is made up of:
+
+DerivAF(neuron input) * synapse weight * BackpropDelta of the neuron the synapse was connected to.
+
+Sum all of that neuron's deltas together to get that neuron's BackpropDelta.... and repeat. DerivAF is the derivative of the neuron's activation function, lets avoid the maths and suggest they are all out there on the net, nicely worked out for you.
