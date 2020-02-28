@@ -32,3 +32,9 @@ sampledata is the input data and targetdata is the expected output for each set 
 epochs is the number of times the back-propagation code will loop the entire training data set.
 
 net.BackPropagate(sampledata, targetdata, epochs) runs the back-propagation solver.
+
+### // define specific input and run trained network
+Once the network has been trained feed-forward one set of input data.
+
+### // get network output
+After the feed-forward operation, extract the values from the outputs (be careful of out of bounds requests here).
